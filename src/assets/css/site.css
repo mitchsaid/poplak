@@ -44,7 +44,7 @@ a:hover { color: #000; }
 /* ---------- Shared bits ---------- */
 
 .mono { font-family: var(--font-mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
-.grain { position: absolute; inset: 0; background-image: url("/assets/img/grain.png"); background-size: 240px 240px; pointer-events: none; }
+.grain { position: absolute; inset: 0; background-image: url("../img/grain.png"); background-size: 240px 240px; pointer-events: none; }
 
 /* Text link with the orange underline */
 .ul { font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }

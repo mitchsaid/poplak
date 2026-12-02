@@ -1,6 +1,11 @@
+import { HtmlBasePlugin } from "@11ty/eleventy";
+
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 export default function (eleventyConfig) {
+  // Rewrites root-relative links (/about/, /assets/…) when the site is served
+  // from a sub-path such as https://mitchsaid.github.io/poplak/.
+  eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addGlobalData("currentYear", () => new Date().getFullYear());
 
@@ -32,6 +37,7 @@ export default function (eleventyConfig) {
   });
 
   return {
+    pathPrefix: process.env.PATH_PREFIX || "/",
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     templateFormats: ["njk", "md"],
     htmlTemplateEngine: "njk",

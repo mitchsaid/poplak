@@ -7,12 +7,30 @@
   "shareImage": "/assets/img/photos/share.jpg",
   "photoCredit": "Daniel Hewett",
   "nav": [
-    { "label": "Home", "url": "/" },
-    { "label": "About", "url": "/about/" },
-    { "label": "Journalism", "url": "/journalism/" },
-    { "label": "Books & Films", "url": "/books-and-films/" },
-    { "label": "Events", "url": "/events/" },
-    { "label": "Contact", "url": "/contact/" }
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Journalism",
+      "url": "/journalism/"
+    },
+    {
+      "label": "Books & Films",
+      "url": "/books-and-films/"
+    },
+    {
+      "label": "Events",
+      "url": "/events/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
   ],
   "ballast": {
     "url": "https://ballastjournalism.substack.com/",
@@ -29,8 +47,21 @@
     "speaking": ""
   },
   "links": [
-    { "label": "Ballast", "url": "https://ballastjournalism.substack.com/" },
-    { "label": "Substack", "url": "https://substack.com/@richardpoplak" },
-    { "label": "Daily Maverick", "url": "https://www.dailymaverick.co.za/author/richardpoplak/" }
+    {
+      "label": "Ballast",
+      "url": "https://ballastjournalism.substack.com/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/richpoplak/"
+    },
+    {
+      "label": "Substack",
+      "url": "https://substack.com/@richardpoplak"
+    },
+    {
+      "label": "Daily Maverick",
+      "url": "https://www.dailymaverick.co.za/author/richardpoplak/"
+    }
   ]
 }

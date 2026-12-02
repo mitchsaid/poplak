@@ -43,4 +43,6 @@ Add an entry to `src/_data/articles.json`:
 
 `.github/workflows/deploy.yml` builds the site and publishes it to GitHub Pages on every push to `main`, and once a day so the Ballast feed stays current. To switch it on, go to the repository's **Settings → Pages** and set **Source** to **GitHub Actions**. To use a custom domain, add it there and point the domain's DNS at GitHub Pages.
 
+When the site is served from `https://<user>.github.io/<repo>/`, the workflow sets `PATH_PREFIX` so links and images resolve under that sub-path; on a custom domain it builds for the root. To test a sub-path build locally: `PATH_PREFIX=/poplak/ npm run build`.
+
 The output in `_site/` is plain HTML, so it can also be hosted on Netlify, Cloudflare Pages or any static host.
