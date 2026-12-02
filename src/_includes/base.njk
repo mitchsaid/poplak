@@ -32,7 +32,7 @@
 
   <header class="site-header">
     <div class="wrap site-header__inner">
-      <a class="wordmark" href="/">Richard Poplak</a>
+      <a class="wordmark" href="/"><span class="wordmark__text">Richard Poplak</span></a>
       <nav class="nav" aria-label="Main">
         {%- for item in site.nav %}
         <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
