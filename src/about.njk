@@ -1,0 +1,61 @@
+---
+layout: base.njk
+title: About
+permalink: /about/
+description: Richard Poplak is an award-winning author, journalist and filmmaker. He edits at large for Daily Maverick and has reported from over 30 countries.
+---
+<header class="wrap page-head">
+  <p class="mono">About</p>
+  <h1>Richard Poplak</h1>
+  <p>Award-winning author, journalist and filmmaker.</p>
+</header>
+
+<section class="wrap sec">
+  <div class="split">
+    <figure class="photo photo--portrait">
+      <div class="photo__frame">
+        <img src="/assets/img/photos/portrait.jpg" srcset="/assets/img/photos/portrait-sm.jpg 600w, /assets/img/photos/portrait.jpg 1100w" sizes="(max-width: 1000px) 100vw, 560px" alt="Richard Poplak seated with his arms folded, in black and white" width="1100" height="1375">
+        <div class="grain"></div>
+      </div>
+      <figcaption class="photo__credit">Photo: {{ site.photoCredit }}</figcaption>
+    </figure>
+    <div class="stack">
+      <p class="lead">Richard Poplak is an award-winning author, journalist, and filmmaker. He edits at large for Daily Maverick, and has reported from over 30 countries for the New York Times, Financial Times, Atlantic Monthly, Globe and Mail, Guardian and others.</p>
+      <div class="prose">
+        <p>He has won a National Magazine Award in Canada, and has received numerous honourable mentions. Richard has worked as a freelance journalist and writer since 2005. His work has been anthologized numerous times, and he has frequently appeared on Al Jazeera, BBC, CBC, CNN and elsewhere as a commentator on topics that range from world events to sport. He is considered a go-to voice on African geopolitics, South African politics, the Canadian extractive sector and international cycling. He is a former Rockefeller Fellow, and a recipient of the Bookmark Award for the best journalist in South Africa. He was also a contributor to the global investigative journalism collective Deca Stories.</p>
+        <p>As a member of the #GuptaLeaks team, he helped break one of the biggest stories in South African media history. The journalistic consortium won the Taco Kuiper Award for Investigative Journalism and Vodacom Journalist of the Year, and was cited for a Nat Nakasa Award for bravery in journalism. In 2019, the team won the Global Shining Light Award, the highest honour in investigative journalism.</p>
+        <p>He has published six books: <em>Ja, No, Man: Growing Up White in Apartheid-Era South Africa</em> (Penguin Canada, 2007); <em>The Sheikh’s Batmobile: In Pursuit of American Pop Culture in the Muslim World</em> (Penguin Canada, 2009 / Soft Skull Press, 2010); <em>Kenk: A Graphic Portrait</em> (Pop Sandbox, 2010); <em>Until Julius Comes: Adventures in the Political Jungle</em>, an anthology of his Daily Maverick election coverage (Tafelberg, 2014); <em>Continental Shift: A Journey into Africa’s Changing Fortunes</em>, with Kevin Bloom (Jonathan Ball / Portobello, 2016); and <em>Midas Men: The Savage History of a Modern Gold Empire</em> (Hachette, 2027).</p>
+        <p>Before he became a journalist, Richard trained as a filmmaker and fine artist at Montreal’s Concordia University (1992–1995), and has produced and directed numerous music videos, television commercials and documentary films. With his long-term collaborator Diana Neille, he co-directed <em>Influence</em>, a documentary feature on the public relations firm Bell Pottinger, which premiered in competition at the Sundance Film Festival in 2020, won numerous awards, and was nominated for a Critics Choice Award.</p>
+        <p>He is currently the Cultural Fellow at the Nucleus Institute, a think tank, and is completing his second film, <em>Alphabet’s City: How Google Tried to Steal Toronto</em>. His first fiction film, <em>White Flower</em>, will begin shooting in early 2027. He is the co-founder of the news and analysis site <a class="ul" href="{{ site.ballast.url }}">Ballast</a>.</p>
+      </div>
+    </div>
+  </div>
+  <dl class="stats">
+    <div><dt>Reported from</dt><dd>30+ countries</dd></div>
+    <div><dt>Published</dt><dd>6 books</dd></div>
+    <div><dt>Influence premiered</dt><dd>Sundance 2020</dd></div>
+    <div><dt>#GuptaLeaks</dt><dd>Shining Light</dd></div>
+  </dl>
+</section>
+
+<section class="wrap sec two-col">
+  <div class="panel">
+    <h2>Selected honours</h2>
+    <ul class="contact-list">
+      <li><span class="mono">2019</span><span>Global Shining Light Award, with the #GuptaLeaks team</span></li>
+      <li><span class="mono">Canada</span><span>National Magazine Award</span></li>
+      <li><span class="mono">South Africa</span><span>Bookmark Award, best journalist</span></li>
+      <li><span class="mono">#GuptaLeaks</span><span>Taco Kuiper Award; Vodacom Journalist of the Year</span></li>
+      <li><span class="mono">Fellowship</span><span>Rockefeller Fellow</span></li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>Find Richard</h2>
+    <ul class="contact-list">
+      {%- for l in site.links %}
+      <li><span class="mono">{{ l.label }}</span><a class="ul" href="{{ l.url }}">{{ l.url | replace("https://", "") | replace("www.", "") }}</a></li>
+      {%- endfor %}
+    </ul>
+    <a class="ul" href="/contact/">Contact</a>
+  </div>
+</section>

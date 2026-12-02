@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "midas-men",
+    "title": "Midas Men",
+    "subtitle": "The Savage History of a Modern Gold Empire",
+    "kind": "Book",
+    "year": "2027",
+    "status": "Coming March 2027",
+    "featured": true,
+    "publisher": "Hachette UK",
+    "cover": "/assets/img/covers/midas-men.jpg",
+    "coverFit": "contain",
+    "summary": "Poplak’s sixth book, published by Hachette in March 2027.",
+    "description": "The contemporary gold industry is a globe-straddling empire. Midas Men follows Barrick from its beginnings to global prominence, and the politicians, arms dealers, mercenaries and miners who built it, along with the activists who stood against it.",
+    "links": [
+      {
+        "label": "Hachette UK",
+        "url": "https://www.hachette.co.uk/titles/richard-poplak/midas-men/9781806493388/"
+      }
+    ]
+  },
+  {
+    "slug": "alphabets-city",
+    "title": "Alphabet’s City",
+    "subtitle": "How Google Tried to Steal Toronto",
+    "kind": "Film",
+    "year": "",
+    "status": "In production",
+    "featured": true,
+    "credit": "Co-written and co-directed with Diana Neille",
+    "cover": "",
+    "summary": "Poplak’s second documentary feature, co-directed with long-term collaborator Diana Neille.",
+    "description": "The second feature documentary from Richard Poplak and Diana Neille tells the story of Sidewalk Labs, the Alphabet company that set out to build a ‘smart’ neighbourhood on Toronto’s waterfront.",
+    "links": []
+  },
+  {
+    "slug": "influence",
+    "title": "Influence",
+    "subtitle": "",
+    "kind": "Film",
+    "year": "2020",
+    "status": "",
+    "credit": "Written and directed with Diana Neille",
+    "cover": "/assets/img/covers/influence.jpg",
+    "summary": "A portrait of Lord Tim Bell and Bell Pottinger, the PR firm whose spin campaigns stretched from Thatcher’s Britain to state capture in South Africa.",
+    "description": "A portrait of the late Lord Tim Bell and Bell Pottinger, the London public relations firm whose geopolitical spin-doctoring ran from Thatcher’s Britain to the Gupta family’s campaign in South Africa. Influence premiered in competition at the 2020 Sundance Film Festival, played more than 45 festivals worldwide, and was nominated for a Critics Choice Award and a Canadian Screen Award for Best Cinematography.",
+    "links": [
+      {
+        "label": "Watch on Apple TV",
+        "url": "https://tv.apple.com/us/movie/influence/umc.cmc.206ugqunaohqlayj5f020atct"
+      },
+      {
+        "label": "Watch on Vimeo",
+        "url": "https://vimeo.com/ondemand/influence2"
+      },
+      {
+        "label": "EyeSteelFilm",
+        "url": "https://www.eyesteelfilm.com/portfolio/influence/?lang=en"
+      }
+    ]
+  },
+  {
+    "slug": "continental-shift",
+    "title": "Continental Shift",
+    "subtitle": "A Journey into Africa’s Changing Fortunes",
+    "kind": "Book",
+    "year": "2016",
+    "status": "",
+    "credit": "With Kevin Bloom",
+    "publisher": "Jonathan Ball / Portobello Books",
+    "cover": "/assets/img/covers/continental-shift.jpg",
+    "summary": "Nine years, 18 countries and 600 interviews: a reported journey through Africa’s 21st century, written with Kevin Bloom.",
+    "description": "Written with Kevin Bloom over nine years, 18 countries and some 600 interviews, Continental Shift is a reported journey through the forces remaking Africa in the 21st century.",
+    "links": []
+  },
+  {
+    "slug": "until-julius-comes",
+    "title": "Until Julius Comes",
+    "subtitle": "Adventures in the Political Jungle",
+    "kind": "Book",
+    "year": "2014",
+    "status": "",
+    "publisher": "Tafelberg",
+    "cover": "/assets/img/covers/until-julius-comes.jpg",
+    "summary": "An anthology of Poplak’s Daily Maverick coverage of South Africa’s 2014 election.",
+    "description": "An anthology of Poplak’s Daily Maverick coverage of the 2014 South African election, filed under the byline Hannibal Elector.",
+    "links": []
+  },
+  {
+    "slug": "kenk",
+    "title": "Kenk",
+    "subtitle": "A Graphic Portrait",
+    "kind": "Graphic novel",
+    "year": "2010",
+    "status": "",
+    "publisher": "Pop Sandbox",
+    "cover": "/assets/img/covers/kenk.jpg",
+    "summary": "A graphic portrait of Igor Kenk, Toronto’s notorious bicycle thief.",
+    "description": "A graphic-novel portrait of Igor Kenk, the Toronto bike-shop owner the press called the world’s most prolific bicycle thief, built from photographs and interviews.",
+    "links": []
+  },
+  {
+    "slug": "the-sheikhs-batmobile",
+    "title": "The Sheikh’s Batmobile",
+    "subtitle": "In Pursuit of American Pop Culture in the Muslim World",
+    "kind": "Book",
+    "year": "2009",
+    "status": "",
+    "publisher": "Penguin Canada / Soft Skull Press",
+    "cover": "/assets/img/covers/sheikhs-batmobile.jpg",
+    "summary": "A journey in pursuit of American pop culture across the Muslim world.",
+    "description": "A journey through the Muslim world in pursuit of American pop culture, and what it means to the people who consume it.",
+    "links": []
+  },
+  {
+    "slug": "ja-no-man",
+    "title": "Ja, No, Man",
+    "subtitle": "Growing Up White in Apartheid-Era South Africa",
+    "kind": "Book",
+    "year": "2007",
+    "status": "",
+    "publisher": "Penguin Canada",
+    "cover": "/assets/img/covers/ja-no-man.jpg",
+    "summary": "A memoir of growing up white, Jewish and oblivious in 1980s Johannesburg.",
+    "description": "A memoir of growing up white and Jewish in apartheid-era Johannesburg, and of the strange, oblivious childhood the system produced.",
+    "links": []
+  }
+]

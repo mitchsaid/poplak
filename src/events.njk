@@ -1,0 +1,31 @@
+---
+layout: base.njk
+title: Events
+permalink: /events/
+description: Talks, readings and screenings with Richard Poplak.
+---
+<header class="wrap page-head">
+  <p class="mono">Events</p>
+  <h1>Talks, readings &amp; screenings</h1>
+  <p>Richard speaks on African geopolitics, investigative journalism, disinformation, the extractive industries and more.</p>
+</header>
+
+<section class="wrap sec two-col">
+  <div class="panel">
+    <h2>Upcoming</h2>
+    {%- if events.length %}
+    <ul class="contact-list">
+      {%- for e in events %}
+      <li><span class="mono">{{ e.date | monthYear }}</span><span>{% if e.url %}<a class="ul" href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}<br><span class="mono">{{ e.venue }}, {{ e.city }}</span></span></li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p class="empty">No public dates right now. New dates for <em>Midas Men</em> will be posted here.</p>
+    {%- endif %}
+  </div>
+  <div class="panel">
+    <h2>Book Richard</h2>
+    <p>For festivals, conferences, universities and screenings of <em>Influence</em>, get in touch with details of the event, date and audience.</p>
+    <a class="ul" href="/contact/">Speaking enquiries</a>
+  </div>
+</section>

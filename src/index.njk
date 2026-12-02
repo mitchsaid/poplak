@@ -1,0 +1,114 @@
+---
+layout: base.njk
+---
+{% set featured = works | where("featured", true) %}
+<section class="wrap hero">
+  <div class="hero__copy">
+    <p class="mono">{{ site.roles }}</p>
+    <h1>Raw, unfiltered investigative journalism <span class="mark">from the source.</span></h1>
+    <p class="hero__lede">Award-winning author, journalist and filmmaker. A go-to voice on African geopolitics, South African politics, the Canadian extractive sector and international cycling.</p>
+    <div class="hero__actions">
+      <a class="btn" href="/books-and-films/">Latest work</a>
+      <a class="ul" href="{{ site.ballast.url }}">Subscribe to Ballast</a>
+    </div>
+  </div>
+  <figure class="photo photo--portrait">
+    <div class="photo__frame">
+      <img src="/assets/img/photos/portrait.jpg" srcset="/assets/img/photos/portrait-sm.jpg 600w, /assets/img/photos/portrait.jpg 1100w" sizes="(max-width: 1000px) 100vw, 560px" alt="Richard Poplak seated with his arms folded, in black and white" width="1100" height="1375">
+      <div class="grain"></div>
+    </div>
+    <figcaption class="photo__credit">Photo: {{ site.photoCredit }}</figcaption>
+  </figure>
+</section>
+
+<section class="wrap sec" aria-labelledby="latest-h">
+  <div class="sec-head">
+    <div class="sec-head__title"><span class="sec-head__num">01</span><h2 id="latest-h">Latest projects</h2></div>
+  </div>
+  <div class="cards">
+    {%- for w in featured %}
+    <a class="card" href="/books-and-films/#{{ w.slug }}">
+      {%- if w.cover %}
+      <span class="card__media card__media--dark"><span class="grain"></span><img src="{{ w.cover }}" alt="Cover of {{ w.title }}" loading="lazy"></span>
+      {%- else %}
+      <span class="card__media card__media--dark"><span class="grain"></span><span class="card__media-title">{{ w.title }}</span></span>
+      {%- endif %}
+      <span class="card__meta mono"><span class="{{ 'tag' if w.kind == 'Book' else 'tag tag--outline' }}">{{ w.status }}</span>{{ w.kind }}</span>
+      <span class="card__title">{{ w.title }}</span>
+      <span class="card__sub">{{ w.subtitle }}. {{ w.summary }}</span>
+      <span class="ul">Find out more</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="wrap sec" aria-labelledby="about-h">
+  <div class="sec-head">
+    <div class="sec-head__title"><span class="sec-head__num">02</span><h2 id="about-h">About</h2></div>
+    <a class="ul" href="/about/">Full bio</a>
+  </div>
+  <div class="split">
+    <figure class="photo photo--wide">
+      <div class="photo__frame">
+        <img src="/assets/img/photos/studio-wide.jpg" alt="Richard Poplak seated in a bare room beside a wooden pallet and a riveted steel pillar" loading="lazy" width="1148" height="766">
+        <div class="grain"></div>
+      </div>
+      <figcaption class="photo__credit photo__credit--below">Photo: {{ site.photoCredit }}</figcaption>
+    </figure>
+    <div class="stack">
+      <p class="lead">Richard Poplak edits at large for Daily Maverick and has reported from over 30 countries for the New York Times, Financial Times, Atlantic Monthly, Globe and Mail, Guardian and others.</p>
+      <div class="prose"><p>Part of the #GuptaLeaks team that won the 2019 Global Shining Light Award, the highest honour in investigative journalism. National Magazine Award winner, former Rockefeller Fellow, and Cultural Fellow at the Nucleus Institute.</p></div>
+      <a class="ul" href="/about/">Read the full bio</a>
+    </div>
+  </div>
+  <dl class="stats">
+    <div><dt>Reported from</dt><dd>30+ countries</dd></div>
+    <div><dt>Published</dt><dd>6 books</dd></div>
+    <div><dt>Influence premiered</dt><dd>Sundance 2020</dd></div>
+    <div><dt>#GuptaLeaks</dt><dd>Shining Light</dd></div>
+  </dl>
+</section>
+
+{% include "partials/ballast.njk" %}
+
+<section class="wrap sec sec--top" aria-labelledby="journ-h">
+  <div class="sec-head">
+    <div class="sec-head__title"><span class="sec-head__num">03</span><h2 id="journ-h">Journalism</h2></div>
+    <a class="ul" href="/journalism/">All journalism</a>
+  </div>
+  <div class="rows">
+    {%- for a in articles | byDateDesc | limit(6) %}
+    {% set short = true %}{% include "partials/row.njk" %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="wrap sec" aria-labelledby="books-h">
+  <div class="sec-head">
+    <div class="sec-head__title"><span class="sec-head__num">04</span><h2 id="books-h">Books &amp; Films</h2></div>
+    <a class="ul" href="/books-and-films/">Everything</a>
+  </div>
+  <div class="tiles">
+    {%- for w in works %}
+    {% include "partials/tile.njk" %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="wrap sec two-col">
+  <div class="panel" aria-labelledby="events-h">
+    <div class="sec-head__title"><span class="sec-head__num">05</span><h2 id="events-h">Events</h2></div>
+    {%- if events.length %}
+    <p>{{ events[0].title }} — {{ events[0].venue }}, {{ events[0].city }} · {{ events[0].date | monthYear }}</p>
+    <a class="ul" href="/events/">All events</a>
+    {%- else %}
+    <p>No public dates right now. Richard speaks on African geopolitics, investigative journalism, the extractive industries and more.</p>
+    <a class="ul" href="/contact/">Invite Richard to speak</a>
+    {%- endif %}
+  </div>
+  <div class="panel" aria-labelledby="contact-h">
+    <div class="sec-head__title"><span class="sec-head__num">06</span><h2 id="contact-h">Contact</h2></div>
+    <p>For press, commissions, rights and speaking.</p>
+    <a class="ul" href="/contact/">Get in touch</a>
+  </div>
+</section>

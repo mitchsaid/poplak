@@ -1,0 +1,9 @@
+<a class="tile" href="/books-and-films/#{{ w.slug }}">
+  {%- if w.cover %}
+  <span class="tile__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="Cover of {{ w.title }}" loading="lazy" width="300" height="450"></span>
+  {%- else %}
+  <span class="tile__cover tile__cover--blank">{{ w.title }}</span>
+  {%- endif %}
+  <span class="tile__title">{{ w.title }}</span>
+  <span class="mono">{{ w.kind }} · {{ w.year or w.status }}</span>
+</a>

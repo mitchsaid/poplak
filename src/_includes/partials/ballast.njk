@@ -1,0 +1,23 @@
+<section class="ballast" aria-labelledby="ballast-h">
+  <div class="grain"></div>
+  <div class="wrap ballast__inner">
+    <div class="ballast__brand">
+      <p class="mono">The newsletter · with Diana Neille</p>
+      <h2 id="ballast-h" class="ballast__logo">
+        <img src="/assets/img/brand/ballast-wordmark.png" alt="Ballast" width="840" height="196">
+      </h2>
+      <p class="ballast__tagline">{{ site.ballast.tagline }}</p>
+      <a class="btn" href="{{ site.ballast.subscribe }}">Subscribe free on Substack</a>
+    </div>
+    <div class="ballast__latest">
+      <p class="mono">Latest from Ballast</p>
+      <ul class="ballast__posts">
+        {%- for p in ballast.posts %}
+        <li><a href="{{ p.url }}"><span class="mono">{{ p.date | monthYear }}</span><span>{{ p.title }}</span></a></li>
+        {%- endfor %}
+      </ul>
+      <p class="mono">{{ site.ballast.schedule }}</p>
+      <div class="link-list"><a class="ul" href="{{ site.ballast.archive }}">Archive</a><a class="ul" href="{{ site.ballast.podcast }}">Podcast</a></div>
+    </div>
+  </div>
+</section>

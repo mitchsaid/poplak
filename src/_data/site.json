@@ -1,0 +1,36 @@
+{
+  "name": "Richard Poplak",
+  "url": "https://richardpoplak.com",
+  "tagline": "Raw, unfiltered investigative journalism from the source.",
+  "description": "Richard Poplak is an award-winning author, journalist and filmmaker reporting on power, money and politics across Africa, Canada and beyond.",
+  "roles": "Journalist · Author · Filmmaker",
+  "shareImage": "/assets/img/photos/share.jpg",
+  "photoCredit": "Daniel Hewett",
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "About", "url": "/about/" },
+    { "label": "Journalism", "url": "/journalism/" },
+    { "label": "Books & Films", "url": "/books-and-films/" },
+    { "label": "Events", "url": "/events/" },
+    { "label": "Contact", "url": "/contact/" }
+  ],
+  "ballast": {
+    "url": "https://ballastjournalism.substack.com/",
+    "subscribe": "https://ballastjournalism.substack.com/subscribe",
+    "podcast": "https://ballastjournalism.substack.com/podcast",
+    "archive": "https://ballastjournalism.substack.com/archive",
+    "tagline": "Blistering investigative journalism and analysis that roves the planet, but serves as your home.",
+    "schedule": "New posts Tuesdays & Fridays, plus the Ballast podcast and culture reviews."
+  },
+  "contact": {
+    "email": "",
+    "literaryAgent": "",
+    "filmContact": "",
+    "speaking": ""
+  },
+  "links": [
+    { "label": "Ballast", "url": "https://ballastjournalism.substack.com/" },
+    { "label": "Substack", "url": "https://substack.com/@richardpoplak" },
+    { "label": "Daily Maverick", "url": "https://www.dailymaverick.co.za/author/richardpoplak/" }
+  ]
+}

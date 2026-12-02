@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: Journalism
+permalink: /journalism/
+description: Selected journalism by Richard Poplak for the New York Times, the Globe and Mail, The Walrus and more.
+---
+<header class="wrap page-head">
+  <p class="mono">Journalism</p>
+  <h1>Selected journalism</h1>
+  <p>Reporting and commentary for the New York Times, the Globe and Mail, The Walrus, Daily Maverick and others. For twice-weekly dispatches, read <a class="ul" href="{{ site.ballast.url }}">Ballast</a>.</p>
+</header>
+
+<section class="wrap sec">
+  {%- for group in articles | byDateDesc | groupByYear %}
+  <h2 class="year-label">{{ group.label }}</h2>
+  <div class="rows">
+    {%- for a in group.items %}
+    {% set short = false %}{% set showDek = true %}{% include "partials/row.njk" %}
+    {%- endfor %}
+  </div>
+  {%- endfor %}
+  <p class="more"><a class="ul" href="https://www.dailymaverick.co.za/author/richardpoplak/">More at Daily Maverick</a></p>
+</section>
+
+{% include "partials/ballast.njk" %}

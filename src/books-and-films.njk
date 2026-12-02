@@ -1,0 +1,47 @@
+---
+layout: base.njk
+title: Books & Films
+permalink: /books-and-films/
+description: Books and documentary films by Richard Poplak, from Ja, No, Man and Kenk to Influence and Midas Men.
+---
+<header class="wrap page-head">
+  <p class="mono">Books &amp; Films</p>
+  <h1>Books &amp; films</h1>
+  <p>Six books and two feature documentaries, with a first fiction film on the way.</p>
+</header>
+
+<section class="wrap sec">
+  <div class="works">
+    {%- for w in works %}
+    <article class="work" id="{{ w.slug }}">
+      {%- if w.cover %}
+      <div class="work__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="Cover of {{ w.title }}" loading="lazy" width="300" height="450"></div>
+      {%- else %}
+      <div class="work__cover tile__cover--blank">{{ w.title }}</div>
+      {%- endif %}
+      <div class="work__body">
+        <p class="mono">{{ w.kind }}{% if w.year %} · {{ w.year }}{% endif %}{% if w.status %} · {{ w.status }}{% endif %}</p>
+        <h2>{{ w.title }}</h2>
+        {%- if w.subtitle %}<p class="work__subtitle">{{ w.subtitle }}</p>{% endif %}
+        <p class="work__desc">{{ w.description }}</p>
+        {%- if w.credit or w.publisher %}
+        <p class="mono">{{ w.credit }}{% if w.credit and w.publisher %} · {% endif %}{{ w.publisher }}</p>
+        {%- endif %}
+        {%- if w.links.length %}
+        <div class="work__links">
+          {%- for l in w.links %}<a class="ul" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+        </div>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor %}
+    <article class="work" id="white-flower">
+      <div class="work__cover tile__cover--blank">White Flower</div>
+      <div class="work__body">
+        <p class="mono">Fiction film · In development</p>
+        <h2>White Flower</h2>
+        <p class="work__desc">Richard’s first fiction film. Shooting begins in early 2027.</p>
+      </div>
+    </article>
+  </div>
+</section>

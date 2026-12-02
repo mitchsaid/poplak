@@ -1,0 +1,8 @@
+<a class="row" href="{{ a.url }}">
+  <span class="mono">{{ a.outletShort if short else a.outlet }}{% if a.date %} · {{ a.date | monthYear }}{% endif %}</span>
+  <span class="row__title">{{ a.title }}</span>
+  <span class="row__arrow" aria-hidden="true">↗</span>
+  {%- if showDek and a.dek %}
+  <span class="row__dek">{{ a.dek }}</span>
+  {%- endif %}
+</a>

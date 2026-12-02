@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: Contact
+permalink: /contact/
+description: Contact Richard Poplak for press, commissions, rights and speaking.
+---
+<header class="wrap page-head">
+  <p class="mono">Contact</p>
+  <h1>Get in touch</h1>
+  <p>For press, commissions, rights and speaking.</p>
+</header>
+
+<section class="wrap sec two-col">
+  <div class="panel">
+    <h2>Enquiries</h2>
+    <ul class="contact-list">
+      <li><span class="mono">Press &amp; commissions</span><span>{% if site.contact.email %}<a class="ul" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% else %}Email address coming soon{% endif %}</span></li>
+      <li><span class="mono">Literary agent</span><span>{{ site.contact.literaryAgent or "To be confirmed" }}</span></li>
+      <li><span class="mono">Film</span><span>{{ site.contact.filmContact or "To be confirmed" }}</span></li>
+      <li><span class="mono">Speaking</span><span>{{ site.contact.speaking or "To be confirmed" }}</span></li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>Elsewhere</h2>
+    <ul class="contact-list">
+      {%- for l in site.links %}
+      <li><span class="mono">{{ l.label }}</span><a class="ul" href="{{ l.url }}">{{ l.url | replace("https://", "") | replace("www.", "") }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include "partials/ballast.njk" %}
