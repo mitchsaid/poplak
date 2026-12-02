@@ -273,3 +273,15 @@ a:hover .lnk, a:focus-visible .lnk { background-size: 100% 2px; }
 .site-footer .ul { font-weight: 500; }
 .site-footer__legal { margin: 0; border-top: 1px solid #3a3936; padding-top: 20px; font-size: 14px; color: #cfcdc8; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 .work__cover.tile__cover--blank { display: flex; align-items: center; justify-content: center; background: var(--ink); color: #fff; font-size: 26px; }
+
+/* ---------- Scroll reveal ----------
+   Elements fade up a few pixels as they enter the viewport. Only active when
+   the inline script in base.njk adds .reveal to <html> (JS on, motion allowed),
+   so content is never hidden without JavaScript. */
+.reveal :is(.hero__copy > *, .hero .photo, .page-head > *, .sec-head, .card, .split > *, .stats > div, .ballast__brand, .ballast__latest, .row, .year-label, .tile, .work, .panel) {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0s);
+}
+.reveal :is(.hero__copy > *, .hero .photo, .page-head > *, .sec-head, .card, .split > *, .stats > div, .ballast__brand, .ballast__latest, .row, .year-label, .tile, .work, .panel).is-in { opacity: 1; transform: none; }

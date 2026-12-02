@@ -21,6 +21,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@900&family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/assets/css/site.css">
   <script src="/assets/js/menu.js" defer></script>
+  <script>
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("reveal");
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -65,5 +70,22 @@
       <p class="site-footer__legal"><span>© {{ currentYear }} Richard Poplak</span><span>Portraits: {{ site.photoCredit }}</span></p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      if (!root.classList.contains("reveal")) return;
+      var els = document.querySelectorAll(".hero__copy > *, .hero .photo, .page-head > *, .sec-head, .card, .split > *, .stats > div, .ballast__brand, .ballast__latest, .row, .year-label, .tile, .work, .panel");
+      var io = new IntersectionObserver(function (entries) {
+        var i = 0;
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          e.target.style.setProperty("--reveal-delay", Math.min(i++, 6) * 70 + "ms");
+          e.target.classList.add("is-in");
+          io.unobserve(e.target);
+        });
+      }, { rootMargin: "0px 0px -6% 0px" });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
 </body>
 </html>
