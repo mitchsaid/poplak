@@ -34,7 +34,7 @@ layout: base.njk
       <span class="card__media card__media--dark"><span class="grain"></span><span class="card__media-title">{{ w.title }}</span></span>
       {%- endif %}
       <span class="card__meta mono"><span class="{{ 'tag' if w.kind == 'Book' else 'tag tag--outline' }}">{{ w.status }}</span>{{ w.kind }}</span>
-      <span class="card__title">{{ w.title }}</span>
+      <span class="card__title"><span class="lnk">{{ w.title }}</span></span>
       <span class="card__sub">{{ w.subtitle }}. {{ w.summary }}</span>
       <span class="ul">Find out more</span>
     </a>

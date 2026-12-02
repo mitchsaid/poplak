@@ -13,7 +13,7 @@
       <p class="mono">Latest from Ballast</p>
       <ul class="ballast__posts">
         {%- for p in ballast.posts %}
-        <li><a href="{{ p.url }}"><span class="mono">{{ p.date | monthYear }}</span><span>{{ p.title }}</span></a></li>
+        <li><a href="{{ p.url }}"><span class="mono">{{ p.date | monthYear }}</span><span><span class="lnk">{{ p.title }}</span></span></a></li>
         {%- endfor %}
       </ul>
       <p class="mono">{{ site.ballast.schedule }}</p>
