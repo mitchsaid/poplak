@@ -98,9 +98,13 @@ layout: base.njk
 <section class="wrap sec two-col">
   <div class="panel" aria-labelledby="events-h">
     <div class="sec-head__title"><span class="sec-head__num">05</span><h2 id="events-h">Events</h2></div>
-    {%- if events.length %}
-    <p>{{ events[0].title }} — {{ events[0].venue }}, {{ events[0].city }} · {{ events[0].date | monthYear }}</p>
-    <a class="ul" href="/events/">All events</a>
+    {%- set nextEvents = events | upcoming %}
+    {%- if nextEvents.length %}
+    {%- set e = nextEvents[0] %}
+    <p class="mono">Next · {{ e.date | longDate }} · {{ e.format }}</p>
+    <a class="event-teaser" href="/events/"><span class="lnk">{{ e.title }}</span></a>
+    <p>{% if e.role %}{{ e.role }}. {% endif %}{{ e.time }}.</p>
+    <div class="link-list">{% if e.rsvp %}<a class="ul" href="{{ e.rsvp.url }}">{{ e.rsvp.label }}</a>{% endif %}<a class="ul" href="/events/">Event details</a></div>
     {%- else %}
     <p>No public dates right now. Richard speaks on African geopolitics, investigative journalism, the extractive industries and more.</p>
     <a class="ul" href="/contact/">Invite Richard to speak</a>

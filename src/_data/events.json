@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "title": "Election on the Edge: Lessons from Brazil",
+    "date": "2026-12-10",
+    "time": "3pm CAT / 8am EST · 90 minutes",
+    "format": "Webinar",
+    "venue": "Online",
+    "city": "",
+    "host": "Nucleus Institute in partnership with SAIIA",
+    "role": "Richard moderates the panel",
+    "description": "A discussion of Brazil’s recent, highly contested elections, in which President Luiz Inácio Lula da Silva narrowly beat Flávio Bolsonaro in a nail-biter full of lessons for every democracy riven by deep social and economic divisions. What happened in Brazil? How did Lula survive? And what can South Africans (and others) learn from this historic moment?",
+    "people": [
+      "Opening remarks by Nucleus director Mcebisi Jonas",
+      "Remarks by Rodrigo Govedise, Chargé d’Affaires at the Embassy of Brazil",
+      "Gustavo de Carvalho, Acting Head of the African Governance and Diplomacy Programme, SAIIA",
+      "Sanusha Naidoo, Senior Fellow, Institute for Global Dialogue",
+      "Dr Benjamin Fogel, Deputy Director of Alameda and historian of Brazil"
+    ],
+    "rsvp": {
+      "label": "RSVP for the webinar link",
+      "url": "mailto:info@nucleus.org.za?subject=RSVP%3A%20Election%20on%20the%20Edge%20webinar"
+    }
+  }
+]

@@ -75,7 +75,7 @@
     (function () {
       var root = document.documentElement;
       if (!root.classList.contains("reveal")) return;
-      var els = document.querySelectorAll(".hero__copy > *, .hero .photo, .page-head > *, .sec-head, .card, .split > *, .stats > div, .ballast__brand, .ballast__latest, .row, .year-label, .tile, .work, .panel");
+      var els = document.querySelectorAll(".hero__copy > *, .hero .photo, .page-head > *, .sec-head, .card, .split > *, .stats > div, .ballast__brand, .ballast__latest, .row, .year-label, .tile, .work, .panel, .event");
       var io = new IntersectionObserver(function (entries) {
         var i = 0;
         entries.forEach(function (e) {

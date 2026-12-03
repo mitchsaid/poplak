@@ -2,27 +2,61 @@
 layout: base.njk
 title: Events
 permalink: /events/
-description: Talks, readings and screenings with Richard Poplak.
+description: Talks, panels, readings and screenings with Richard Poplak.
 ---
+{% set upcomingEvents = events | upcoming %}
+{% set pastEvents = events | past %}
 <header class="wrap page-head">
   <p class="mono">Events</p>
   <h1>Talks, readings &amp; <span class="mark">screenings</span></h1>
   <p>Richard speaks on African geopolitics, investigative journalism, disinformation, the extractive industries and more.</p>
 </header>
 
+<section class="wrap sec">
+  <div class="sec-head">
+    <div class="sec-head__title"><h2>Upcoming</h2></div>
+  </div>
+  {%- if upcomingEvents.length %}
+  <div class="events">
+    {%- for e in upcomingEvents %}
+    <article class="event">
+      <div class="event__date">
+        <span class="event__day">{{ e.date | day }}</span>
+        <span class="mono">{{ e.date | monthShort }} {{ e.date | year }}</span>
+      </div>
+      <div class="event__body">
+        <p class="mono">{{ e.format }}{% if e.venue %} · {{ e.venue }}{% endif %}{% if e.city %}, {{ e.city }}{% endif %}</p>
+        <h3>{{ e.title }}</h3>
+        <p class="event__meta">{{ e.date | longDate }}{% if e.time %} · {{ e.time }}{% endif %}</p>
+        {%- if e.host %}<p class="mono">{{ e.host }}</p>{% endif %}
+        {%- if e.role %}<p class="event__role">{{ e.role }}</p>{% endif %}
+        {%- if e.description %}<p class="event__desc">{{ e.description }}</p>{% endif %}
+        {%- if e.people and e.people.length %}
+        <ul class="event__people">
+          {%- for person in e.people %}<li>{{ person }}</li>{% endfor %}
+        </ul>
+        {%- endif %}
+        {%- if e.rsvp %}<a class="btn" href="{{ e.rsvp.url }}">{{ e.rsvp.label }}</a>{% elif e.url %}<a class="btn" href="{{ e.url }}">Event details</a>{% endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="empty">No public dates right now. New dates for <em>Midas Men</em> will be posted here.</p>
+  {%- endif %}
+</section>
+
 <section class="wrap sec two-col">
+  {%- if pastEvents.length %}
   <div class="panel">
-    <h2>Upcoming</h2>
-    {%- if events.length %}
+    <h2>Past events</h2>
     <ul class="contact-list">
-      {%- for e in events %}
-      <li><span class="mono">{{ e.date | monthYear }}</span><span>{% if e.url %}<a class="ul" href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}<br><span class="mono">{{ e.venue }}, {{ e.city }}</span></span></li>
+      {%- for e in pastEvents %}
+      <li><span class="mono">{{ e.date | monthYear }}</span><span>{{ e.title }}<br><span class="mono">{{ e.format }}{% if e.host %} · {{ e.host }}{% endif %}</span></span></li>
       {%- endfor %}
     </ul>
-    {%- else %}
-    <p class="empty">No public dates right now. New dates for <em>Midas Men</em> will be posted here.</p>
-    {%- endif %}
   </div>
+  {%- endif %}
   <div class="panel">
     <h2>Book Richard</h2>
     <p>For festivals, conferences, universities and screenings of <em>Influence</em>, get in touch with details of the event, date and audience.</p>
