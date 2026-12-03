@@ -294,12 +294,12 @@ a:hover .lnk, a:focus-visible .lnk { background-size: 100% 2px; }
    The marker stroke from the headline, cut across each portrait.
    Multiply lets the photo's blacks print through the orange. */
 .photo__frame::after {
-  --slash-angle: -9deg;
-  content: ""; position: absolute; left: -8%; right: -8%; top: 66%; height: 9%;
+  --slash-angle: -15deg;
+  content: ""; position: absolute; left: -10%; right: -10%; top: 74%; height: 15%;
   background: var(--accent); mix-blend-mode: multiply; opacity: 0.92;
   transform: rotate(var(--slash-angle)); transform-origin: left center; pointer-events: none;
 }
-.photo--wide .photo__frame::after { --slash-angle: -6deg; top: 72%; height: 10%; }
+.photo--wide .photo__frame::after { --slash-angle: -11deg; top: 78%; height: 17%; }
 
 /* ---------- Video embed ---------- */
 .work__video { width: 100%; max-width: 640px; aspect-ratio: 16 / 9; background: #000; margin-top: 8px; }
