@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="A small white flower on a black background">
+  <rect width="400" height="600" fill="#111"/>
+  <g transform="translate(200 300)">
+    <g fill="#f7f5ef">
+      <ellipse cx="0" cy="-17" rx="10" ry="17"/>
+      <ellipse cx="0" cy="-17" rx="10" ry="17" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-17" rx="10" ry="17" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-17" rx="10" ry="17" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-17" rx="10" ry="17" transform="rotate(288)"/>
+    </g>
+    <g stroke="#d9d5cb" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M0 -6 L0 -26"/><path d="M0 -6 L0 -26" transform="rotate(72)"/><path d="M0 -6 L0 -26" transform="rotate(144)"/><path d="M0 -6 L0 -26" transform="rotate(216)"/><path d="M0 -6 L0 -26" transform="rotate(288)"/>
+    </g>
+    <circle r="6.5" fill="#e8c95a"/>
+    <circle r="3" fill="#c9a33a"/>
+  </g>
+</svg>

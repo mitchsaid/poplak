@@ -4,20 +4,21 @@
     "title": "Midas Men",
     "subtitle": "The Savage History of a Modern Gold Empire",
     "kind": "Book",
-    "year": "2027",
-    "status": "Coming March 2027",
+    "year": "",
+    "status": "Available worldwide March 2027",
     "featured": true,
-    "publisher": "Hachette UK",
+    "publisher": "Portfolio (US), McClelland & Stewart (Can), Profile (UK)",
     "cover": "/assets/img/covers/midas-men.jpg",
     "coverFit": "contain",
-    "summary": "Poplak’s sixth book, published by Hachette in March 2027.",
-    "description": "The contemporary gold industry is a globe-straddling empire. Midas Men follows Barrick from its beginnings to global prominence, and the politicians, arms dealers, mercenaries and miners who built it, along with the activists who stood against it.",
+    "summary": "Available worldwide March 2027.",
+    "description": "The contemporary gold industry is a violent globe-straddling empire. Midas Men follows a multinational called Barrick Gold from its strange formation to its global dominance, through the eyes of the politicians, arms dealers, mercenaries and miners who built it, along with the activists who fought its rise.",
     "links": [
       {
-        "label": "Hachette UK",
-        "url": "https://www.hachette.co.uk/titles/richard-poplak/midas-men/9781806493388/"
+        "label": "midasmen.com",
+        "url": "https://www.midasmen.com/"
       }
-    ]
+    ],
+    "video": "UrvspoznVuI"
   },
   {
     "slug": "alphabets-city",
@@ -124,5 +125,18 @@
     "summary": "A memoir of growing up white, Jewish and oblivious in 1980s Johannesburg.",
     "description": "A memoir of growing up white and Jewish in apartheid-era Johannesburg, and of the strange, oblivious childhood the system produced.",
     "links": []
+  },
+  {
+    "slug": "white-flower",
+    "title": "White Flower",
+    "subtitle": "",
+    "kind": "Film",
+    "year": "",
+    "status": "In development",
+    "cover": "/assets/img/covers/white-flower.svg",
+    "summary": "Poplak’s first fiction film.",
+    "description": "White Flower is Poplak’s first fiction film. It begins production early in 2027.",
+    "links": [],
+    "coverAlt": "A small white flower on a black background"
   }
 ]

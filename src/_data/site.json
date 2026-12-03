@@ -1,7 +1,7 @@
 {
   "name": "Richard Poplak",
   "url": "https://richardpoplak.com",
-  "tagline": "Raw, unfiltered investigative journalism from the source.",
+  "tagline": "Raw, unfiltered investigative journalism and political analysis.",
   "description": "Richard Poplak is an award-winning author, journalist and filmmaker reporting on power, money and politics across Africa, Canada and beyond.",
   "roles": "Journalist · Author · Filmmaker",
   "shareImage": "/assets/img/photos/share.jpg",
@@ -54,6 +54,10 @@
     {
       "label": "Instagram",
       "url": "https://www.instagram.com/richpoplak/"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1EGuD1U7Ne/?mibextid=wwXIfr"
     },
     {
       "label": "Substack",

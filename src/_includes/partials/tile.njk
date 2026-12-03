@@ -1,6 +1,6 @@
 <a class="tile" href="/books-and-films/#{{ w.slug }}">
   {%- if w.cover %}
-  <span class="tile__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="Cover of {{ w.title }}" loading="lazy" width="300" height="450"></span>
+  <span class="tile__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="{{ w.coverAlt or ('Cover of ' + w.title) }}" loading="lazy" width="300" height="450"></span>
   {%- else %}
   <span class="tile__cover tile__cover--blank">{{ w.title }}</span>
   {%- endif %}

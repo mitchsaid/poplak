@@ -6,7 +6,7 @@ description: Books and documentary films by Richard Poplak, from Ja, No, Man and
 ---
 <header class="wrap page-head">
   <p class="mono">Books &amp; Films</p>
-  <h1>Books &amp; films</h1>
+  <h1>Books &amp; <span class="mark">films</span></h1>
   <p>Six books and two feature documentaries, with a first fiction film on the way.</p>
 </header>
 
@@ -15,7 +15,7 @@ description: Books and documentary films by Richard Poplak, from Ja, No, Man and
     {%- for w in works %}
     <article class="work" id="{{ w.slug }}">
       {%- if w.cover %}
-      <div class="work__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="Cover of {{ w.title }}" loading="lazy" width="300" height="450"></div>
+      <div class="work__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="{{ w.coverAlt or ('Cover of ' + w.title) }}" loading="lazy" width="300" height="450"></div>
       {%- else %}
       <div class="work__cover tile__cover--blank">{{ w.title }}</div>
       {%- endif %}
@@ -32,16 +32,13 @@ description: Books and documentary films by Richard Poplak, from Ja, No, Man and
           {%- for l in w.links %}<a class="ul" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
         </div>
         {%- endif %}
+        {%- if w.video %}
+        <div class="work__video">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ w.video }}?rel=0" title="{{ w.title }} teaser" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        {%- endif %}
       </div>
     </article>
     {%- endfor %}
-    <article class="work" id="white-flower">
-      <div class="work__cover tile__cover--blank">White Flower</div>
-      <div class="work__body">
-        <p class="mono">Fiction film · In development</p>
-        <h2>White Flower</h2>
-        <p class="work__desc">Richard’s first fiction film. Shooting begins in early 2027.</p>
-      </div>
-    </article>
   </div>
 </section>

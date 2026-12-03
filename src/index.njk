@@ -5,7 +5,7 @@ layout: base.njk
 <section class="wrap hero">
   <div class="hero__copy">
     <p class="mono">{{ site.roles }}</p>
-    <h1>Raw, unfiltered investigative journalism <span class="mark">from the source.</span></h1>
+    <h1>Raw, unfiltered investigative journalism <span class="mark">and political analysis</span></h1>
     <p class="hero__lede">Award-winning author, journalist and filmmaker. A go-to voice on African geopolitics, South African politics, the Canadian extractive sector and international cycling.</p>
     <div class="hero__actions">
       <a class="btn" href="/books-and-films/">Latest work</a>
@@ -56,8 +56,8 @@ layout: base.njk
       <figcaption class="photo__credit photo__credit--below">Photo: {{ site.photoCredit }}</figcaption>
     </figure>
     <div class="stack">
-      <p class="lead">Richard Poplak edits at large for Daily Maverick and has reported from over 30 countries for the New York Times, Financial Times, Atlantic Monthly, Globe and Mail, Guardian and others.</p>
-      <div class="prose"><p>Part of the #GuptaLeaks team that won the 2019 Global Shining Light Award, the highest honour in investigative journalism. National Magazine Award winner, former Rockefeller Fellow, and Cultural Fellow at the Nucleus Institute.</p></div>
+      <p class="lead">Richard Poplak is a senior correspondent at Daily Maverick and has reported from over 30 countries for the New York Times, the Financial Times, the Atlantic Monthly, the Globe and Mail, the Guardian and others.</p>
+      <div class="prose"><p>Poplak was part of the #GuptaLeaks team that won the 2019 Global Shining Light Award, the highest honour in investigative journalism. He is a National Magazine Award winner, a former Rockefeller Fellow, and a Cultural Fellow at the Nucleus Institute.</p></div>
       <a class="ul" href="/about/">Read the full bio</a>
     </div>
   </div>
@@ -78,7 +78,7 @@ layout: base.njk
   </div>
   <div class="rows">
     {%- for a in articles | byDateDesc | limit(6) %}
-    {% set short = true %}{% include "partials/row.njk" %}
+    {% set short = true %}{% set showDek = true %}{% include "partials/row.njk" %}
     {%- endfor %}
   </div>
 </section>
