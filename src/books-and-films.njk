@@ -14,7 +14,9 @@ description: Books and documentary films by Richard Poplak, from Ja, No, Man and
   <div class="works">
     {%- for w in works %}
     <article class="work" id="{{ w.slug }}">
-      {%- if w.cover %}
+      {%- if w.detailCover %}
+      <div class="work__cover"><img src="{{ w.detailCover }}" alt="Cover of {{ w.title }}" loading="lazy" width="300" height="453"></div>
+      {%- elif w.cover %}
       <div class="work__cover{% if w.coverFit == 'contain' %} tile__cover--contain{% endif %}"><img src="{{ w.cover }}" alt="{{ w.coverAlt or ('Cover of ' + w.title) }}" loading="lazy" width="300" height="450"></div>
       {%- else %}
       <div class="work__cover tile__cover--blank">{{ w.title }}</div>
