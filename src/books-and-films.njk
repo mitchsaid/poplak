@@ -29,6 +29,27 @@ description: Books and documentary films by Richard Poplak, from Ja, No, Man and
         {%- if w.credit or w.publisher %}
         <p class="mono">{{ w.credit }}{% if w.credit and w.publisher %} · {% endif %}{{ w.publisher }}</p>
         {%- endif %}
+        {%- if w.press and w.press.length %}
+        <ul class="work__press">
+          {%- for q in w.press %}<li><q>{{ q.quote }}</q> <span class="mono">{{ q.source }}</span></li>{% endfor %}
+        </ul>
+        {%- endif %}
+        {%- if w.awards and w.awards.length %}
+        <ul class="work__awards">
+          {%- for a in w.awards %}<li>{{ a }}</li>{% endfor %}
+        </ul>
+        {%- endif %}
+        {%- if w.laurels and w.laurels.length %}
+        <div class="laurels">
+          {%- for l in w.laurels %}<img src="{{ l.src }}" alt="{{ l.alt }}" loading="lazy">{% endfor %}
+        </div>
+        {%- endif %}
+        {%- if w.buy and w.buy.length %}
+        <div class="work__buy">
+          <span class="mono">{{ "Pre-order" if w.status and "2027" in w.status else "Buy" }}</span>
+          {%- for b in w.buy %}<a class="ul" href="{{ b.url }}">{{ b.label }}</a>{% endfor %}
+        </div>
+        {%- endif %}
         {%- if w.links.length %}
         <div class="work__links">
           {%- for l in w.links %}<a class="ul" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}

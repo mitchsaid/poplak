@@ -19,7 +19,17 @@
       }
     ],
     "video": "UrvspoznVuI",
-    "detailCover": "/assets/img/covers/midas-men-flat.jpg"
+    "detailCover": "/assets/img/covers/midas-men-flat.jpg",
+    "buy": [
+      {
+        "label": "US · Penguin Random House",
+        "url": "https://www.penguinrandomhouse.com/books/720010/midas-men-by-richard-poplak/"
+      },
+      {
+        "label": "UK · Profile Books",
+        "url": "https://profilebooks.com/work/midas-men/"
+      }
+    ]
   },
   {
     "slug": "alphabets-city",
@@ -59,6 +69,61 @@
         "label": "EyeSteelFilm",
         "url": "https://www.eyesteelfilm.com/portfolio/influence/?lang=en"
       }
+    ],
+    "awards": [
+      "Best South African Film — Durban International Film Festival",
+      "Best Producer and Best Writing Jury Prizes — History Film Festival",
+      "Nominee, Best Cinematography in a Feature Length Documentary — Canadian Screen Awards",
+      "Nominee — Critics Choice Documentary Awards",
+      "Official Selection — Sundance Film Festival 2020, World Cinema Documentary Competition"
+    ],
+    "laurels": [
+      {
+        "src": "/assets/img/laurels/sundance-2020.jpg",
+        "alt": "Sundance Film Festival 2020, Official Selection"
+      },
+      {
+        "src": "/assets/img/laurels/canadian-screen-awards-nominee.jpg",
+        "alt": "Canadian Screen Awards 2021, Nominee"
+      },
+      {
+        "src": "/assets/img/laurels/durban-iff.jpg",
+        "alt": "Durban International Film Festival"
+      },
+      {
+        "src": "/assets/img/laurels/doc-nyc-2020-winners-circle.jpg",
+        "alt": "DOC NYC 2020, Winner’s Circle"
+      },
+      {
+        "src": "/assets/img/laurels/sheffield-docfest-2020.jpg",
+        "alt": "Sheffield DocFest 2020, Official Selection"
+      },
+      {
+        "src": "/assets/img/laurels/hot-docs-2020.jpg",
+        "alt": "Hot Docs 2020, Official Selection"
+      },
+      {
+        "src": "/assets/img/laurels/doxa-2020.jpg",
+        "alt": "DOXA Documentary Film Festival 2020, Official Selection"
+      },
+      {
+        "src": "/assets/img/laurels/encounters-2020.jpg",
+        "alt": "Encounters South African International Documentary Festival 2020"
+      }
+    ],
+    "press": [
+      {
+        "quote": "Extraordinary, eye-opening",
+        "source": "The Globe and Mail"
+      },
+      {
+        "quote": "Riveting and stylish",
+        "source": "Screen Daily"
+      },
+      {
+        "quote": "Cool yet blistering",
+        "source": "PopMatters"
+      }
     ]
   },
   {
@@ -73,7 +138,21 @@
     "cover": "/assets/img/covers/continental-shift.jpg",
     "summary": "Nine years, 18 countries and 600 interviews: a reported journey through Africa’s 21st century, written with Kevin Bloom.",
     "description": "Written with Kevin Bloom over nine years, 18 countries and some 600 interviews, Continental Shift is a reported journey through the forces remaking Africa in the 21st century.",
-    "links": []
+    "links": [],
+    "buy": [
+      {
+        "label": "Waterstones",
+        "url": "https://www.waterstones.com/index/search?term=9781846273742"
+      },
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/s?k=9781846273742"
+      },
+      {
+        "label": "AbeBooks",
+        "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9781846273742"
+      }
+    ]
   },
   {
     "slug": "until-julius-comes",
@@ -86,7 +165,21 @@
     "cover": "/assets/img/covers/until-julius-comes.jpg",
     "summary": "An anthology of Poplak’s Daily Maverick coverage of South Africa’s 2014 election.",
     "description": "An anthology of Poplak’s Daily Maverick coverage of the 2014 South African election, filed under the byline Hannibal Elector.",
-    "links": []
+    "links": [],
+    "buy": [
+      {
+        "label": "The Nile",
+        "url": "https://www.thenile.co.nz/books/richard-poplak/until-julius-comes/9780624070092"
+      },
+      {
+        "label": "Takealot",
+        "url": "https://www.takealot.com/all?qsearch=9780624070092"
+      },
+      {
+        "label": "AbeBooks",
+        "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780624070092"
+      }
+    ]
   },
   {
     "slug": "kenk",
@@ -99,7 +192,17 @@
     "cover": "/assets/img/covers/kenk.jpg",
     "summary": "A graphic portrait of Igor Kenk, Toronto’s notorious bicycle thief.",
     "description": "A graphic-novel portrait of Igor Kenk, the Toronto bike-shop owner the press called the world’s most prolific bicycle thief, built from photographs and interviews.",
-    "links": []
+    "links": [],
+    "buy": [
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/s?k=9780986488405"
+      },
+      {
+        "label": "AbeBooks",
+        "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780986488405"
+      }
+    ]
   },
   {
     "slug": "the-sheikhs-batmobile",
@@ -112,7 +215,21 @@
     "cover": "/assets/img/covers/sheikhs-batmobile.jpg",
     "summary": "A journey in pursuit of American pop culture across the Muslim world.",
     "description": "A journey through the Muslim world in pursuit of American pop culture, and what it means to the people who consume it.",
-    "links": []
+    "links": [],
+    "buy": [
+      {
+        "label": "Penguin Random House (US)",
+        "url": "https://www.penguinrandomhouse.com/books/674144/the-sheikhs-batmobile-by-richard-poplak/"
+      },
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/s?k=9781593762926"
+      },
+      {
+        "label": "AbeBooks",
+        "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780143056553"
+      }
+    ]
   },
   {
     "slug": "ja-no-man",
@@ -125,7 +242,22 @@
     "cover": "/assets/img/covers/ja-no-man.jpg",
     "summary": "A memoir of growing up white, Jewish and oblivious in 1980s Johannesburg.",
     "description": "A memoir of growing up white and Jewish in apartheid-era Johannesburg, and of the strange, oblivious childhood the system produced.",
-    "links": []
+    "links": [],
+    "buy": [
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/s?k=9780143050445"
+      },
+      {
+        "label": "AbeBooks",
+        "url": "https://www.abebooks.com/servlet/SearchResults?isbn=9780143050445"
+      }
+    ],
+    "awards": [
+      "Longlisted — Sunday Times Alan Paton Award, 2008",
+      "Shortlisted — University of Johannesburg Prize",
+      "NOW Magazine Top 10 Books of 2007"
+    ]
   },
   {
     "slug": "white-flower",
