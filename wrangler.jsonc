@@ -1,0 +1,11 @@
+// Cloudflare Workers config: serves the Eleventy build in _site/ as a static site.
+// Cloudflare builds with `npm run build`, then deploys with `npx wrangler deploy`.
+{
+  "name": "richardpoplak",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
