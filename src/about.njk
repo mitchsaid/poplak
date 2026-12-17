@@ -59,3 +59,16 @@ description: Richard Poplak is an award-winning author, journalist and filmmaker
     <a class="ul" href="/contact/">Contact</a>
   </div>
 </section>
+
+{%- if site.contacts and site.contacts.length %}
+<section class="wrap sec two-col">
+  <div class="panel">
+    <h2>Contacts</h2>
+    <ul class="contact-list">
+      {%- for c in site.contacts %}
+      <li><span class="mono">{{ c.label }}</span><a class="ul" href="mailto:{{ c.email }}">{{ c.email }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}

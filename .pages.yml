@@ -277,6 +277,21 @@ content:
           - name: speaking
             label: Speaking enquiries
             type: string
+      - name: contacts
+        label: Contacts on the About page
+        type: object
+        list: true
+        description: Shown in order under "Contacts" on the About page.
+        fields:
+          - name: label
+            label: For
+            type: string
+            required: true
+            description: e.g. *US publicity* or *All other queries*.
+          - name: email
+            label: Email
+            type: string
+            required: true
       - name: links
         label: Social and profile links
         type: object

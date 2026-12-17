@@ -46,6 +46,24 @@
     "filmContact": "",
     "speaking": ""
   },
+  "contacts": [
+    {
+      "label": "US publicity",
+      "email": "amali@penguinrandomhouse.com"
+    },
+    {
+      "label": "Canada publicity",
+      "email": "scook@penguinrandomhouse.com"
+    },
+    {
+      "label": "UK publicity",
+      "email": "robert.loyko-greer@profilebooks.com"
+    },
+    {
+      "label": "All other queries",
+      "email": "diana.neille@gmail.com"
+    }
+  ],
   "links": [
     {
       "label": "Ballast",
