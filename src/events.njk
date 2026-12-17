@@ -36,7 +36,7 @@ description: Talks, panels, readings and screenings with Richard Poplak.
           {%- for person in e.people %}<li>{{ person }}</li>{% endfor %}
         </ul>
         {%- endif %}
-        {%- if e.rsvp %}<a class="btn" href="{{ e.rsvp.url }}">{{ e.rsvp.label }}</a>{% elif e.url %}<a class="btn" href="{{ e.url }}">Event details</a>{% endif %}
+        {%- if e.rsvp and e.rsvp.url %}<a class="btn" href="{{ e.rsvp.url }}">{{ e.rsvp.label or "RSVP" }}</a>{% elif e.url %}<a class="btn" href="{{ e.url }}">Event details</a>{% endif %}
       </div>
     </article>
     {%- endfor %}

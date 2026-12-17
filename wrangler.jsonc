@@ -7,5 +7,7 @@
     "directory": "./_site",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  // Lets Cloudflare build a preview of each pull request (npx wrangler preview).
+  "previews": {}
 }

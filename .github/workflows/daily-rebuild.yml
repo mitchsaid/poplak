@@ -1,0 +1,31 @@
+name: Daily rebuild
+
+# Cloudflare Workers Builds deploys the site on every push to main. This
+# workflow only asks Cloudflare for one extra build a day, so the "Latest from
+# Ballast" posts stay fresh and past events move off "Upcoming".
+#
+# Setup: in Cloudflare, open Workers & Pages → richardpoplak → Settings →
+# Builds → Deploy Hooks, create a hook for the main branch, and save its URL
+# as the repository secret CLOUDFLARE_DEPLOY_HOOK (Settings → Secrets and
+# variables → Actions).
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # 04:17 UTC = 06:17 in South Africa
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger a Cloudflare build
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::The CLOUDFLARE_DEPLOY_HOOK secret isn't set. See the comment at the top of this workflow."
+            exit 1
+          fi
+          curl --fail-with-body --silent --show-error -X POST "$HOOK"
