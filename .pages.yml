@@ -1,0 +1,290 @@
+# Pages CMS configuration (https://pagescms.org).
+# Gives Richard an editor for the data files in src/_data/. Each save is a
+# commit to this repository, and Cloudflare rebuilds the site from it.
+
+media:
+  input: src/assets/img
+  output: /assets/img
+  extensions: [jpg, jpeg, png, webp, svg]
+
+settings:
+  content:
+    # Keep any keys in the JSON that aren't described below, rather than
+    # dropping them on save.
+    merge: true
+
+content:
+  - name: articles
+    label: Journalism
+    icon: newspaper
+    type: file
+    path: src/_data/articles.json
+    list: true
+    fields:
+      - name: title
+        label: Headline
+        type: string
+        required: true
+      - name: outlet
+        label: Publication
+        type: string
+        required: true
+        description: Full name, e.g. *The Globe and Mail*.
+      - name: outletShort
+        label: Publication (short)
+        type: string
+        description: Shown on the home page list, e.g. *Globe and Mail* or *NYT*. Leave blank to use the full name.
+      - name: date
+        label: Date published
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Articles are sorted and grouped by year using this date, newest first. Articles without a date go under "Earlier".
+      - name: url
+        label: Link to the article
+        type: string
+        required: true
+      - name: dek
+        label: Summary
+        type: text
+        description: One or two sentences shown under the headline on the Journalism page.
+
+  - name: events
+    label: Events
+    icon: calendar
+    type: file
+    path: src/_data/events.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+        description: Events move from Upcoming to Past events automatically the day after this date.
+      - name: time
+        label: Time
+        type: string
+        description: As it should appear, e.g. *3pm CAT / 8am EST · 90 minutes*.
+      - name: format
+        label: Type
+        type: string
+        description: e.g. *Webinar*, *Panel*, *Reading*, *Screening*.
+      - name: venue
+        label: Venue
+        type: string
+        description: Venue name, or *Online*.
+      - name: city
+        label: City
+        type: string
+      - name: host
+        label: Organised by
+        type: string
+      - name: role
+        label: Richard's role
+        type: string
+        description: e.g. *Richard moderates the panel*.
+      - name: description
+        label: Description
+        type: text
+      - name: people
+        label: Speakers
+        type: string
+        list: true
+        description: One line per speaker.
+      - name: rsvp
+        label: RSVP button
+        type: object
+        description: Optional. Shown as a button on the event.
+        fields:
+          - name: label
+            label: Button text
+            type: string
+          - name: url
+            label: Link
+            type: string
+            description: A web address, or *mailto:someone@example.org* for email RSVPs.
+      - name: url
+        label: Event page
+        type: string
+        description: Used for an "Event details" button when there's no RSVP button.
+
+  - name: works
+    label: Books & Films
+    icon: book
+    type: file
+    path: src/_data/works.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: subtitle
+        label: Subtitle
+        type: string
+      - name: slug
+        label: Short name for links
+        type: string
+        required: true
+        description: Lower case with hyphens, e.g. *midas-men*. Used in the page link, so don't change it once it's live.
+      - name: kind
+        label: Type
+        type: select
+        required: true
+        options:
+          values: [Book, Film, Graphic novel]
+      - name: year
+        label: Year
+        type: string
+        description: Year of release. Leave blank for work that isn't out yet.
+      - name: status
+        label: Status
+        type: string
+        description: e.g. *In development*, *In production* or *Available worldwide March 2027*. Leave blank once it's out.
+      - name: featured
+        label: Show on the home page
+        type: boolean
+      - name: summary
+        label: Short summary
+        type: text
+        description: One line, shown on the home page.
+      - name: description
+        label: Description
+        type: text
+      - name: publisher
+        label: Publisher
+        type: string
+        description: Books only.
+      - name: credit
+        label: Credit
+        type: string
+        description: e.g. *Written and directed with Diana Neille*.
+      - name: cover
+        label: Cover image
+        type: image
+      - name: coverAlt
+        label: Cover description
+        type: string
+        description: For screen readers. Leave blank to use "Cover of" and the title.
+      - name: detailCover
+        label: Flat cover image
+        type: image
+        description: Optional. A flat version of the cover for the Books & Films page.
+      - name: coverFit
+        label: Fit whole cover in the frame
+        type: select
+        options:
+          values: [contain]
+        description: Choose *contain* if the cover image shouldn't be cropped.
+      - name: video
+        label: YouTube video ID
+        type: string
+        description: The part after *v=* in a YouTube link, e.g. *UrvspoznVuI*.
+      - name: buy
+        label: Where to buy
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Store
+            type: string
+            description: e.g. *US · Penguin Random House*.
+          - name: url
+            label: Link
+            type: string
+      - name: links
+        label: Other links
+        type: object
+        list: true
+        description: Watch links, official sites and so on.
+        fields:
+          - name: label
+            label: Text
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: press
+        label: Press quotes
+        type: object
+        list: true
+        fields:
+          - name: quote
+            label: Quote
+            type: text
+          - name: source
+            label: Publication
+            type: string
+      - name: awards
+        label: Awards
+        type: string
+        list: true
+      - name: laurels
+        label: Festival laurels
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: Laurel image
+            type: image
+          - name: alt
+            label: Description
+            type: string
+
+  - name: site
+    label: Site settings
+    icon: settings
+    type: file
+    path: src/_data/site.json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: description
+        label: Short bio for search engines and sharing
+        type: text
+      - name: roles
+        label: Roles
+        type: string
+      - name: shareImage
+        label: Sharing image
+        type: image
+      - name: photoCredit
+        label: Portrait photo credit
+        type: string
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - name: email
+            label: Email
+            type: string
+          - name: literaryAgent
+            label: Literary agent
+            type: string
+          - name: filmContact
+            label: Film enquiries
+            type: string
+          - name: speaking
+            label: Speaking enquiries
+            type: string
+      - name: links
+        label: Social and profile links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Name
+            type: string
+          - name: url
+            label: Link
+            type: string
