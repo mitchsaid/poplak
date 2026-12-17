@@ -269,6 +269,10 @@ a:hover .lnk, a:focus-visible .lnk { background-size: 100% 2px; }
 .contact-list { list-style: none; margin: 0; padding: 0; width: 100%; }
 .contact-list li { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 8px 24px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
 @media (max-width: 640px) { .contact-list li { grid-template-columns: minmax(0, 1fr); } }
+.contacts { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 0 32px; }
+.contacts li { display: flex; flex-direction: column; gap: 6px; padding: 14px 0; border-bottom: 1px solid var(--rule); min-width: 0; }
+.panel .contacts__email { font-size: 15px; font-weight: 400; padding: 0; overflow-wrap: anywhere; }
+.link-row { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .link-list { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
 .empty { padding: 28px; background: var(--tint); width: 100%; }
 

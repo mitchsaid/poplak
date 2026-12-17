@@ -61,14 +61,10 @@ description: Richard Poplak is an award-winning author, journalist and filmmaker
 </section>
 
 {%- if site.contacts and site.contacts.length %}
-<section class="wrap sec two-col">
+<section class="wrap sec" id="contacts">
   <div class="panel">
     <h2>Contacts</h2>
-    <ul class="contact-list">
-      {%- for c in site.contacts %}
-      <li><span class="mono">{{ c.label }}</span><a class="ul" href="mailto:{{ c.email }}">{{ c.email }}</a></li>
-      {%- endfor %}
-    </ul>
+    {% include "partials/contacts.njk" %}
   </div>
 </section>
 {%- endif %}

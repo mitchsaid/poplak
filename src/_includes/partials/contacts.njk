@@ -1,0 +1,6 @@
+{#- Contacts from site.json, shown on the About and Contact pages. #}
+<ul class="contacts">
+  {%- for c in site.contacts %}
+  <li><span class="mono">{{ c.label }}</span><a class="ul contacts__email" href="mailto:{{ c.email }}">{{ c.email }}</a></li>
+  {%- endfor %}
+</ul>
