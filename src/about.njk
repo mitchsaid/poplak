@@ -59,3 +59,12 @@ description: Richard Poplak is an award-winning author, journalist and filmmaker
     <a class="ul" href="/contact/">Contact</a>
   </div>
 </section>
+
+{%- if site.contacts and site.contacts.length %}
+<section class="wrap sec" id="contacts">
+  <div class="panel">
+    <h2>Contacts</h2>
+    {% include "partials/contacts.njk" %}
+  </div>
+</section>
+{%- endif %}

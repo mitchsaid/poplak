@@ -261,22 +261,21 @@ content:
       - name: photoCredit
         label: Portrait photo credit
         type: string
-      - name: contact
-        label: Contact
+      - name: contacts
+        label: Contacts
         type: object
+        list: true
+        description: Shown in order on the About and Contact pages.
         fields:
+          - name: label
+            label: For
+            type: string
+            required: true
+            description: e.g. *US publicity* or *All other queries*.
           - name: email
             label: Email
             type: string
-          - name: literaryAgent
-            label: Literary agent
-            type: string
-          - name: filmContact
-            label: Film enquiries
-            type: string
-          - name: speaking
-            label: Speaking enquiries
-            type: string
+            required: true
       - name: links
         label: Social and profile links
         type: object

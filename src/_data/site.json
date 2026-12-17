@@ -40,12 +40,24 @@
     "tagline": "Blistering investigative journalism and analysis that roves the planet, but serves as your home.",
     "schedule": "New posts Tuesdays & Fridays, plus the Ballast podcast and culture reviews."
   },
-  "contact": {
-    "email": "",
-    "literaryAgent": "",
-    "filmContact": "",
-    "speaking": ""
-  },
+  "contacts": [
+    {
+      "label": "US publicity",
+      "email": "amali@penguinrandomhouse.com"
+    },
+    {
+      "label": "Canada publicity",
+      "email": "scook@penguinrandomhouse.com"
+    },
+    {
+      "label": "UK publicity",
+      "email": "robert.loyko-greer@profilebooks.com"
+    },
+    {
+      "label": "All other queries",
+      "email": "diana.neille@gmail.com"
+    }
+  ],
   "links": [
     {
       "label": "Ballast",
@@ -57,7 +69,7 @@
     },
     {
       "label": "Facebook",
-      "url": "https://www.facebook.com/share/1EGuD1U7Ne/?mibextid=wwXIfr"
+      "url": "https://www.facebook.com/richpop"
     },
     {
       "label": "Substack",
