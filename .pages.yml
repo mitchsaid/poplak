@@ -185,7 +185,7 @@ content:
       - name: video
         label: YouTube video ID
         type: string
-        description: The part after *v=* in a YouTube link, e.g. *UrvspoznVuI*.
+        description: The part after *v=* in a YouTube link, e.g. *i9GEseZCmME*.
       - name: buy
         label: Where to buy
         type: object
